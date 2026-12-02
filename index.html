@@ -37,8 +37,9 @@
     const tg = window.Telegram.WebApp;
     tg.expand();
     function buy(plan) {
-      tg.showAlert('Вы выбрали тариф: ' + plan + '. Скоро здесь откроется оплата!');
+      tg.openTelegramLink('https://t.me' + encodeURIComponent('Привет! Хочу купить Fast Shield VPN (' + plan + ')'));
     }
   </script>
 </body>
 </html>
+
